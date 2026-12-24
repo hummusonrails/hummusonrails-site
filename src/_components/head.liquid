@@ -1,9 +1,6 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-{% capture page_title %}{{ title | strip_html | strip_newlines }}{% endcapture %}
-<title>{% if page_title != "" %}{{ page_title | escape }} | {{ metadata.title | escape }}{% else %}{{ metadata.title | escape }}: {{ metadata.tagline | escape }}{% endif %}</title>
 
-<meta name="description" content="{{ metadata.description }}" />
-
-<link rel="stylesheet" href="/_bridgetown/static/css/main.52fc0aacd6f6fcde1946.css" />
-<script src="/_bridgetown/static/js/main.c950d4e318befcd31391.js" defer></script>
+<link rel="stylesheet" href="{% asset_path css %}" />
+<script src="{% asset_path js %}" defer></script>
+{% live_reload_dev_js %}

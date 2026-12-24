@@ -1,5 +1,4 @@
 import "../styles/index.css"
 
-// Import all javascript files from src/_components
-const componentsContext = require.context("bridgetownComponents", true, /.js$/)
-componentsContext.keys().forEach(componentsContext)
+// Import all JavaScript and CSS files from src/_components
+import components from "$components/**/*.{js,jsx,js.rb,css}"
