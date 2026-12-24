@@ -2,8 +2,6 @@
 
 The link page at [www.hummusonrails.com](https://www.hummusonrails.com/), built with [Bridgetown](https://www.bridgetownrb.com/), Tailwind CSS and esbuild.
 
-`timemint-api/` is a separate Express service that serves the metadata for TimeMint NFTs on Arbitrum.
-
 ## Prerequisites
 
 - Ruby 3.4.13 (`.ruby-version`)
@@ -43,16 +41,6 @@ The styles live in `frontend/styles/index.css`. The theme and share controls use
 
 `src/_data/google_analytics.rb` controls the Google Analytics ID and when visits are counted.
 
-## TimeMint API
-
-```sh
-cd timemint-api
-npm install
-npm start
-```
-
-`GET /slot/:id.json` returns the metadata for a minted slot. Set `PORT` and `RPC_URL` to change the port (3001) and the Arbitrum One endpoint.
-
 ## Deployment
 
-Render builds and publishes both the site and the API on every push to `main`. Google Analytics is only added to the live build, never to pull request previews or local builds.
+Render builds and publishes the site on every push to `main`. Google Analytics is only added to the live build, never to pull request previews or local builds.
