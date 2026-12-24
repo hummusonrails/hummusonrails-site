@@ -4,7 +4,6 @@ title: About Ben
 portrait: onstage.jpeg
 description: Meet Ben Greenberg, the developer advocate and author behind Hummus on Rails.
 permalink: /about/
-sitemap: false
 ---
 
 I’m Ben Greenberg. You might know me as **@hummusonrails**. I spent a decade in adult education and community organizing before I started writing software.
