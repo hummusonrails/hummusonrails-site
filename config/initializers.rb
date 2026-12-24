@@ -7,7 +7,14 @@ Bridgetown.configure do |config|
 
   config.defaults << {
     "scope" => { "path" => "" },
-    "values" => { "image" => "/images/logo.png" },
+    "values" => {
+      "image" => {
+        "path" => "/images/links-preview.jpg",
+        "width" => 1200,
+        "height" => 630,
+        "alt" => "Ben Greenberg teaching a workshop alongside the Hummus on Rails logo",
+      },
+    },
   }
 
   init :"bridgetown-seo-tag"

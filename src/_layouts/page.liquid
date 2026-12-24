@@ -2,6 +2,13 @@
 layout: default
 ---
 
-<h1>{{ data.title }}</h1>
-
-{{ content }}
+<article class="story">
+  {% if data.portrait %}
+    <div class="portrait">
+      <img src="/images/{{ data.portrait }}" width="1422" height="946"
+           alt="Ben giving a technical talk on stage" fetchpriority="high">
+    </div>
+  {% endif %}
+  <h1>{{ data.title | escape }}</h1>
+  {{ content }}
+</article>

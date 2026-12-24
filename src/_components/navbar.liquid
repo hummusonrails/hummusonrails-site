@@ -1,2 +1,18 @@
-<nav>
-</nav>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  {% if resource.relative_url == "/" %}
+    <a class="page-link" href="/about/" aria-label="Hummus on Rails – About Ben" title="About Ben">
+  {% else %}
+    <a class="page-link" href="/" aria-label="Hummus on Rails – All links" title="All links">
+  {% endif %}
+    <img class="site-logo" src="/images/logo.png" width="1200" height="900" alt="Hummus on Rails">
+  </a>
+  <button class="share-button" type="button" aria-label="Share Ben’s links"
+          aria-haspopup="dialog" aria-controls="share" hidden>
+    <svg viewBox="0 0 24 24" width="19" height="19" stroke="currentColor" stroke-width="1.9"
+         fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M12 15V2m-5 5 5-5 5 5M5 10H4a1 1 0 0 0-1 1v8a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-8a1 1 0 0 0-1-1h-1"/>
+    </svg>
+  </button>
+</header>
+{% render "share", metadata: metadata %}

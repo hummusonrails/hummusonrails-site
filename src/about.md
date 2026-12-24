@@ -1,12 +1,12 @@
 ---
 layout: page
-title: About
+title: About Ben
+portrait: onstage.jpeg
+description: Meet Ben Greenberg, the developer advocate and author behind Hummus on Rails.
 permalink: /about/
 sitemap: false
 ---
 
-This is the basic Bridgetown site template. You can find out more info about customizing your Bridgetown site, as well as basic Bridgetown usage documentation at [bridgetownrb.com](https://bridgetownrb.com/)
+I’m Ben Greenberg. You might know me as **@hummusonrails**. I spent a decade in adult education and community organizing before I started writing software.
 
-You can find the source code for Bridgetown at GitHub:
-[bridgetownrb](https://github.com/bridgetownrb) /
-[bridgetown](https://github.com/bridgetownrb/bridgetown)
+These days I teach developers through [talks and workshops](https://www.bengreenberg.dev/talks). I wrote [*Vector Search with JavaScript*](https://www.bengreenberg.dev/book), and I write about the ethical questions behind our tools in [Code and Conduct](https://codeplusconduct.substack.com/).

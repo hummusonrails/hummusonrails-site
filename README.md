@@ -29,13 +29,19 @@ yarn deploy
 bundle exec bridgetown console
 ```
 
-## Where things are
+## Editing the link page
 
-- `src/index.md`: the links
-- `src/_data/site_metadata.yml`: title, description, social handles and the Search Console verification
-- `src/_data/google_analytics.rb`: the Google Analytics ID and when visits are counted
-- `config/initializers.rb`: site settings and plugins
-- `frontend/`: styles and JavaScript
+To add or reorder links, edit `links` in `src/index.md`. Each entry needs a `name`, a `url` and an `image` filename, including its extension, from `src/images/links/`. The text below the front matter is the short bio.
+
+- For a full-width project link, add an optional `description`.
+- For a compact gold button, use `style: shortcut`.
+- For a square cover, use `style: cover` and add a short `caption`. The name becomes the cover's alt text.
+
+Edit the social profile URLs and site description in `src/_data/site_metadata.yml`. This file also holds the Search Console verification. The profile buttons are in `src/_components/socials.liquid`.
+
+The styles live in `frontend/styles/index.css`. The theme and share controls use `src/_components/navbar.js`. The site URL, social preview image and plugins are configured in `config/initializers.rb`. If the public URL changes, regenerate `src/images/share.png` for the new address.
+
+`src/_data/google_analytics.rb` controls the Google Analytics ID and when visits are counted.
 
 ## TimeMint API
 

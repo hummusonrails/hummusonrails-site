@@ -1,19 +1,12 @@
-# Site settings
-# These are used to personalize your new site. If you look in the HTML files,
-# you will see them accessed via {{ site.metadata.title }}, {{ site.metadata.email }}, and so on.
-# You can create any custom variable you would like, and they will be accessible
-# in the templates via {{ site.metadata.myvariable }}.
-
 title: Hummus on Rails
-tagline: Bringing together technology and community
+tagline: Ben Greenberg
 webmaster_verifications:
   google: qfip5VyM6ubZHK5k8b9dL_t1xCpOs0JaMRYnA5Cjkmw
 twitter:
   username: hummusonrails
-twitter_link: https://www.twitter.com/hummusonrails
-linkedin: https://www.linkedin.com/in/rabbigreenberg/
+twitter_link: https://x.com/hummusonrails
+linkedin: https://www.linkedin.com/in/hummusonrails/
 github: https://github.com/hummusonrails
-twitch: https://www.twitch.tv/hummusonrails
-reddit: https://www.reddit.com/r/hummusonrails/
 description: >-
-  Bringing together technology and community into one delicious combination
+  Ben Greenberg (@hummusonrails) is a developer advocate, author, and speaker.
+  Find his writing, talks, projects, and social profiles here.

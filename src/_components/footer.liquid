@@ -1,10 +1,21 @@
-<footer>
-  <div class="max-w-7xl mx-auto py-12 px-4">
-    <p class="text-center text-base text-gray-400">
-      Powered by <a href="https://www.bridgetownrb.com">Bridgetown</a> with &hearts;
-    </p>
-    <p class="mt-8 text-center text-base text-gray-400">
-      &copy; {{ 'now' | date: '%Y' }} <a href="https://www.bengreenberg.dev">Ben Greenberg</a>. All rights reserved.
-    </p>
+<footer class="colophon">
+  <div class="utilities">
+    {% if resource.relative_url == "/" %}
+      <a href="/about/">About Ben</a>
+    {% else %}
+      <a href="/">All links</a>
+    {% endif %}
+    <button class="theme-button" type="button" hidden>
+      <svg viewBox="0 0 24 24" width="17" height="17" stroke="currentColor" stroke-width="1.8"
+           fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path class="moon" d="M21 13a9 9 0 1 1-10-10 7.5 7.5 0 0 0 10 10Z"/>
+        <g class="sun">
+          <circle cx="12" cy="12" r="4.5"/>
+          <path d="M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.6 1.6M18.4 18.4 20 20M4 20l1.6-1.6M18.4 5.6 20 4"/>
+        </g>
+      </svg>
+      <span>Light mode</span>
+    </button>
   </div>
+  <p>&copy; {{ 'now' | date: '%Y' }} Ben Greenberg · <a href="https://www.bridgetownrb.com">Built with Bridgetown</a></p>
 </footer>

@@ -1,0 +1,18 @@
+<dialog id="share" aria-labelledby="share-heading" closedby="any">
+  <div class="share-panel">
+    <form method="dialog">
+      <button type="submit" aria-label="Close" class="close">
+        <svg viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor"
+             stroke-width="2.5" stroke-linecap="round" aria-hidden="true">
+          <path d="m5 5 14 14M5 19 19 5"/>
+        </svg>
+      </button>
+    </form>
+    <h2 id="share-heading">Share Ben’s links</h2>
+    <img src="/images/share.png" alt="QR code for {{ metadata.title }}" width="185" height="185" loading="lazy">
+    <textarea aria-label="Link address" readonly rows="2" spellcheck="false">{{ '/' | absolute_url }}</textarea>
+    <button type="button" class="copy">Copy link</button>
+    <button type="button" class="native-share" hidden>More sharing options</button>
+    <p role="status"></p>
+  </div>
+</dialog>

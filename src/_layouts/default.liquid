@@ -2,6 +2,7 @@
 <html lang="en">
   <head>
     {% render "head", metadata: site.metadata, title: data.title %}
+    {% if data.robots %}<meta name="robots" content="{{ data.robots | escape }}" />{% endif %}
     {% seo %}
     {% if site.data.google_analytics.live %}{% render "google_tag", id: site.data.google_analytics.id %}{% endif %}
     <script>
@@ -12,10 +13,10 @@
   <body class="{{ data.layout }} {{ data.page_class }}">
     {% render "navbar", metadata: site.metadata, resource: resource %}
 
-    <main>
+    <main id="main">
       {{ content }}
     </main>
 
-    {% render "footer", metadata: site.metadata %}
+    {% render "footer", resource: resource %}
   </body>
 </html>

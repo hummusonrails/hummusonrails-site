@@ -1,20 +1,37 @@
 ---
-# Feel free to add content and custom Front Matter to this file.
-
 layout: home
+title: Ben Greenberg
+links:
+  - name: Website
+    url: https://www.bengreenberg.dev/
+    style: shortcut
+    image: website.svg
+  - name: Blog
+    url: https://www.bengreenberg.dev/blog
+    style: shortcut
+    image: blog.svg
+  - name: Code and Conduct
+    url: https://codeplusconduct.substack.com/
+    style: cover
+    image: code-and-conduct.jpg
+    caption: Read on Substack
+  - name: Learn with Ben
+    url: https://www.youtube.com/@HummusOnRails
+    style: cover
+    image: learn-with-ben.jpg
+    caption: Watch on YouTube
+  - name: Kindled
+    description: Practical AI lessons for work
+    url: https://kindled.tech
+    image: kindled.svg
+  - name: Saqr
+    description: The family AI for the UAE
+    url: https://saqr.family
+    image: saqr.svg
+  - name: Yalla DevRel
+    description: Developer relations consulting
+    url: https://www.yalladevrel.com
+    image: yalla-devrel.png
 ---
 
-<div class="min-h-screen flex items-center justify-center">
-  <div class="p-8 rounded-lg shadow-lg text-center w-80">
-    <img src="images/logo.png" alt="Logo" class="mx-auto mb-4 w-20 h-20 object-contain">
-    <h1 class="text-xl font-semibold mb-6">@hummusonrails</h1>
-    <a href="https://www.bengreenberg.dev/" class="block bg-white text-black p-3 mb-3 rounded-md hover:bg-white/90">Website</a>
-    <a href="https://www.bengreenberg.dev/blog" class="block bg-white text-black p-3 mb-3 rounded-md hover:bg-white/90">Blog</a>
-    <a href="https://github.com/hummusonrails" class="block bg-white text-black p-3 mb-3 rounded-md hover:bg-white/90">GitHub</a>
-    <a href="https://x.com/hummusonrails" class="block bg-white text-black p-3 mb-3 rounded-md hover:bg-white/90">X</a>
-    <a href="https://farcaster.xyz/hummusonrails" class="block bg-white text-black p-3 mb-3 rounded-md hover:bg-white/90">Farcaster</a>
-    <a href="https://www.twitch.tv/hummusonrails" class="block bg-white text-black p-3 mb-3 rounded-md hover:bg-white/90">Twitch</a>
-    <a href="https://www.linkedin.com/in/hummusonrails/" class="block bg-white text-black p-3 mb-3 rounded-md hover:bg-white/90">LinkedIn</a>
-    <a href="https://www.yalladevrel.com" class="block bg-white text-black p-3 mb-3 rounded-md hover:bg-white/90">Yalla, DevRel LLC</a>
-  </div>
-</div>
+Developer, author & speaker

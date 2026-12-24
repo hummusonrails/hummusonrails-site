@@ -2,4 +2,36 @@
 layout: default
 ---
 
-{{ content }}
+<section class="profile" aria-labelledby="profile-name">
+  <div class="portrait">
+    <img src="/images/workshop.webp" width="720" height="711"
+         srcset="/images/workshop.webp 720w, /images/workshop-large.webp 2048w"
+         sizes="(min-width: 600px) 900px, 163vw"
+         alt="Ben Greenberg at a workshop in his “This asset was not AI generated” cap" fetchpriority="high">
+  </div>
+  <h1 id="profile-name" translate="no">{{ data.title | escape }}</h1>
+  <p class="handle" translate="no">@{{ site.metadata.twitter.username }}</p>
+  <div class="bio">{{ content }}</div>
+  {% render "socials", metadata: site.metadata %}
+</section>
+
+<nav class="destinations" aria-label="Website, writing, and projects">
+  {% for link in data.links %}
+    <div class="link {{ link.style | default: 'project' }}">
+      <a class="destination" href="{{ link.url | escape }}">
+        <img src="/images/links/{{ link.image | escape }}" width="44" height="44"
+             alt="{% if link.caption %}{{ link.name | escape }}{% endif %}">
+        <span class="label">
+          {{ link.caption | default: link.name | escape }}
+          {% if link.description %}<span class="description">{{ link.description | escape }}</span>{% endif %}
+        </span>
+      </a>
+      <button type="button" class="share-link" aria-label="Share {{ link.name | escape }}"
+              aria-haspopup="dialog" aria-controls="share" data-title="{{ link.name | escape }}" hidden>
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+          <circle cx="10" cy="4" r="1.5"/><circle cx="10" cy="10" r="1.5"/><circle cx="10" cy="16" r="1.5"/>
+        </svg>
+      </button>
+    </div>
+  {% endfor %}
+</nav>
