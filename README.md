@@ -32,7 +32,7 @@ bundle exec bridgetown console
 To add or reorder links, edit `links` in `src/index.md`. Each entry needs a `name`, a `url` and an `image` filename, including its extension, from `src/images/links/`. The text below the front matter is the short bio.
 
 - For a full-width project link, add an optional `description`.
-- For a compact gold button, use `style: shortcut`.
+- For a compact button, use `style: shortcut`. For the one gold button, use `style: shortcut primary`.
 - For a square cover, use `style: cover` and add a short `caption`. The name becomes the cover's alt text.
 
 Edit the social profile URLs and site description in `src/_data/site_metadata.yml`. This file also holds the Search Console verification. The profile buttons are in `src/_components/socials.liquid`.

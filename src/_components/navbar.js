@@ -25,8 +25,15 @@ const heading = dialog.querySelector("h2")
 const qr = dialog.querySelector("img")
 const address = dialog.querySelector("textarea")
 const feedback = dialog.querySelector('[role="status"]')
+const copyButton = dialog.querySelector(".copy")
 const nativeShare = dialog.querySelector(".native-share")
 let shareTitle
+
+// The button itself shows a successful copy, so that message is for screen readers only.
+function report(message, spokenOnly = false) {
+  feedback.classList.toggle("sr-only", spokenOnly)
+  feedback.textContent = message
+}
 
 if (dialog.showModal) {
   for (const button of document.querySelectorAll('[aria-controls="share"]')) {
@@ -37,7 +44,8 @@ if (dialog.showModal) {
       heading.textContent = button.getAttribute("aria-label")
       address.value = link?.href ?? address.defaultValue
       qr.hidden = Boolean(link)
-      feedback.textContent = ""
+      copyButton.textContent = "Copy link"
+      report("")
       dialog.showModal()
     })
   }
@@ -47,14 +55,16 @@ if (dialog.showModal) {
 }
 
 address.addEventListener("focus", () => address.select())
-dialog.querySelector(".copy").addEventListener("click", async () => {
+copyButton.addEventListener("click", async () => {
   try {
     await navigator.clipboard.writeText(address.value)
-    feedback.textContent = "Link copied!"
+    copyButton.textContent = "Link copied"
+    report("Link copied", true)
   } catch {
+    copyButton.textContent = "Copy link"
     address.focus()
     address.select()
-    feedback.textContent = "Copy the selected link manually."
+    report("Copy the selected link manually.")
   }
 })
 
@@ -65,7 +75,7 @@ if (navigator.share) {
       await navigator.share({ title: shareTitle, url: address.value })
       dialog.close()
     } catch (error) {
-      if (error.name !== "AbortError") feedback.textContent = "Sharing unavailable. Try Copy link."
+      if (error.name !== "AbortError") report("Sharing unavailable. Try Copy link.")
     }
   })
 }

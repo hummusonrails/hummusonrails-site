@@ -4,7 +4,7 @@ title: Ben Greenberg
 links:
   - name: Website
     url: https://www.bengreenberg.dev/
-    style: shortcut
+    style: shortcut primary
     image: website.svg
   - name: Blog
     url: https://www.bengreenberg.dev/blog
